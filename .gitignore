@@ -1,0 +1,14 @@
+# Environment variables - contains secrets, never commit
+.env
+.env.key
+*.env
+
+# n8n & database persistent data
+n8n-setup/n8n_data/
+n8n-setup/postgres_data/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
